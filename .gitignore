@@ -1,0 +1,29 @@
+# Entorno virtual
+venv/
+.venv/
+env/
+
+# Cache de Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Archivos de audio (pesados y privados)
+*.m4a
+*.mp3
+*.wav
+*.aac
+*.flac
+
+# Archivos generados
+*.txt
+*.md
+!README.md
+
+# Modelos descargados de Whisper / CTranslate2
+models/
+.cache/
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
